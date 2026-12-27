@@ -1,0 +1,105 @@
+h1{
+    color:#f50000
+}
+h2{
+    color:rgb(5,200,5);
+}
+
+p{
+    color:chocolate
+}
+
+button{
+    color:blue;
+    background-color: aqua;
+    
+    
+}
+
+body{
+    background-color:#baab88;
+}
+*{
+    color:black;
+}
+form{
+    color:#f50000;
+}
+#list4{
+    color:blue;
+
+}
+#list1{
+    color:red;
+
+}
+header{
+    text-align: right;
+}
+img{
+    text-align: right;
+}
+div{
+    text-align: right;
+}
+#sky{
+    text-align: center;
+}
+#sky1{
+    font-family: cursive;
+    font-size: 20;
+    text-transform: capitalize;
+}
+big{
+    font-family: cursive;
+    font-size: 20;
+}
+small{
+    font-family: cursive;
+    font-size: 20;
+    color:blue;
+}
+#sky2{
+    text-align: left;
+    border-style: dotted;
+    height: 10px;
+    border-width: 1px;
+
+}
+#sky3{
+    font-family: cursive;
+
+}
+#sky4{
+    height: 2px;
+    /* width: 10px; */
+
+}
+#sky5{
+    border-style: dotted;
+    padding: left;
+    border-radius: 5px;
+    background-color: #f50000;
+    height: 150px;
+    width: 150px;
+}
+#103{
+    background-color: red;
+}
+#navbar{
+    height:60px;
+    text-align: left;
+    
+}
+#button1{
+    background-color: red;
+} 
+#logo{
+    font-size: 50px;
+}
+a{
+    margin-right: 100px;
+    text-decoration: none;
+}
+
+    
